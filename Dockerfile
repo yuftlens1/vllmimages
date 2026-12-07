@@ -1,1 +1,1 @@
-FROM vllm/vllm-openai:latest-cu129
+FROM vllm/vllm-openai:latest
